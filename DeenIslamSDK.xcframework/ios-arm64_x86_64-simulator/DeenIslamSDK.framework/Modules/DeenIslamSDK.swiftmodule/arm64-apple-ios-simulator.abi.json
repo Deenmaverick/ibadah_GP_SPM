@@ -107792,203 +107792,203 @@
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/IbadahHome.swift",
       "kind": "IntegerLiteral",
-      "offset": 109012,
+      "offset": 104284,
       "length": 2,
       "value": "28"
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/IbadahHome.swift",
       "kind": "BooleanLiteral",
-      "offset": 109050,
+      "offset": 104322,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/IbadahHome.swift",
       "kind": "IntegerLiteral",
-      "offset": 109205,
+      "offset": 104477,
       "length": 4,
       "value": "0xF5"
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/IbadahHome.swift",
       "kind": "IntegerLiteral",
-      "offset": 109210,
+      "offset": 104482,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/IbadahHome.swift",
       "kind": "IntegerLiteral",
-      "offset": 109222,
+      "offset": 104494,
       "length": 4,
       "value": "0xFF"
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/IbadahHome.swift",
       "kind": "IntegerLiteral",
-      "offset": 109227,
+      "offset": 104499,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/IbadahHome.swift",
       "kind": "IntegerLiteral",
-      "offset": 109238,
+      "offset": 104510,
       "length": 4,
       "value": "0xFF"
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/IbadahHome.swift",
       "kind": "IntegerLiteral",
-      "offset": 109243,
+      "offset": 104515,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/IbadahHome.swift",
       "kind": "IntegerLiteral",
-      "offset": 109255,
+      "offset": 104527,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/IbadahHome.swift",
       "kind": "IntegerLiteral",
-      "offset": 109327,
+      "offset": 104599,
       "length": 4,
       "value": "0xF7"
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/IbadahHome.swift",
       "kind": "IntegerLiteral",
-      "offset": 109332,
+      "offset": 104604,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/IbadahHome.swift",
       "kind": "IntegerLiteral",
-      "offset": 109344,
+      "offset": 104616,
       "length": 4,
       "value": "0xED"
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/IbadahHome.swift",
       "kind": "IntegerLiteral",
-      "offset": 109349,
+      "offset": 104621,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/IbadahHome.swift",
       "kind": "IntegerLiteral",
-      "offset": 109360,
+      "offset": 104632,
       "length": 4,
       "value": "0xFF"
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/IbadahHome.swift",
       "kind": "IntegerLiteral",
-      "offset": 109365,
+      "offset": 104637,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/IbadahHome.swift",
       "kind": "IntegerLiteral",
-      "offset": 109377,
+      "offset": 104649,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/IbadahHome.swift",
       "kind": "FloatLiteral",
-      "offset": 109441,
+      "offset": 104713,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/IbadahHome.swift",
       "kind": "FloatLiteral",
-      "offset": 109449,
+      "offset": 104721,
       "length": 4,
       "value": "0.45"
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/IbadahHome.swift",
       "kind": "FloatLiteral",
-      "offset": 109498,
+      "offset": 104770,
       "length": 3,
       "value": "1.0"
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/IbadahHome.swift",
       "kind": "FloatLiteral",
-      "offset": 109506,
+      "offset": 104778,
       "length": 4,
       "value": "0.55"
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/IbadahHome.swift",
       "kind": "IntegerLiteral",
-      "offset": 109546,
+      "offset": 104818,
       "length": 2,
       "value": "28"
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/IbadahHome.swift",
       "kind": "IntegerLiteral",
-      "offset": 109608,
+      "offset": 104880,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/IbadahHome.swift",
       "kind": "FloatLiteral",
-      "offset": 109856,
+      "offset": 105128,
       "length": 4,
       "value": "0.33"
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/IbadahHome.swift",
       "kind": "IntegerLiteral",
-      "offset": 109927,
+      "offset": 105199,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/IbadahHome.swift",
       "kind": "FloatLiteral",
-      "offset": 109933,
+      "offset": 105205,
       "length": 3,
       "value": "0.5"
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/IbadahHome.swift",
       "kind": "IntegerLiteral",
-      "offset": 109985,
+      "offset": 105257,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/IbadahHome.swift",
       "kind": "FloatLiteral",
-      "offset": 109991,
+      "offset": 105263,
       "length": 3,
       "value": "0.5"
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/IbadahHome.swift",
       "kind": "IntegerLiteral",
-      "offset": 110034,
+      "offset": 105306,
       "length": 2,
       "value": "28"
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/IbadahHome.swift",
       "kind": "IntegerLiteral",
-      "offset": 110105,
+      "offset": 105377,
       "length": 1,
       "value": "2"
     },
@@ -108634,7 +108634,7 @@
       "kind": "StringLiteral",
       "offset": 156,
       "length": 9,
-      "value": "\"v1.0.12\""
+      "value": "\"v1.0.13\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ViewController\/Vmax\/VmaxAdSpaceManager.swift",
@@ -110682,50 +110682,190 @@
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ViewController\/Qurbani\/QurbaniCategoryDetails\/Cell\/RichContentDetailsCell.swift",
+      "kind": "StringLiteral",
+      "offset": 803,
+      "length": 6,
+      "value": "\"more\""
+    },
+    {
+      "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ViewController\/Qurbani\/QurbaniCategoryDetails\/Cell\/RichContentDetailsCell.swift",
+      "kind": "StringLiteral",
+      "offset": 922,
+      "length": 10,
+      "value": "\"ellipsis\""
+    },
+    {
+      "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ViewController\/Qurbani\/QurbaniCategoryDetails\/Cell\/RichContentDetailsCell.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1127,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ViewController\/Qurbani\/QurbaniCategoryDetails\/Cell\/RichContentDetailsCell.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1154,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ViewController\/Qurbani\/QurbaniCategoryDetails\/Cell\/RichContentDetailsCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 821,
+      "offset": 1438,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ViewController\/Qurbani\/QurbaniCategoryDetails\/Cell\/RichContentDetailsCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 936,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ViewController\/Qurbani\/QurbaniCategoryDetails\/Cell\/RichContentDetailsCell.swift",
-      "kind": "BooleanLiteral",
-      "offset": 1195,
+      "offset": 1494,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ViewController\/Qurbani\/QurbaniCategoryDetails\/Cell\/RichContentDetailsCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 1591,
-      "length": 2,
-      "value": "16"
+      "offset": 1739,
+      "length": 1,
+      "value": "8"
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ViewController\/Qurbani\/QurbaniCategoryDetails\/Cell\/RichContentDetailsCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 1626,
-      "length": 4,
-      "value": "true"
-    },
-    {
-      "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ViewController\/Qurbani\/QurbaniCategoryDetails\/Cell\/RichContentDetailsCell.swift",
-      "kind": "BooleanLiteral",
-      "offset": 1685,
+      "offset": 1854,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ViewController\/Qurbani\/QurbaniCategoryDetails\/Cell\/RichContentDetailsCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 1761,
+      "offset": 2113,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ViewController\/Qurbani\/QurbaniCategoryDetails\/Cell\/RichContentDetailsCell.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2690,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ViewController\/Qurbani\/QurbaniCategoryDetails\/Cell\/RichContentDetailsCell.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2725,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ViewController\/Qurbani\/QurbaniCategoryDetails\/Cell\/RichContentDetailsCell.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2784,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ViewController\/Qurbani\/QurbaniCategoryDetails\/Cell\/RichContentDetailsCell.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2860,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ViewController\/Qurbani\/QurbaniCategoryDetails\/Cell\/RichContentDetailsCell.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2905,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ViewController\/Qurbani\/QurbaniCategoryDetails\/Cell\/RichContentDetailsCell.swift",
+      "kind": "BooleanLiteral",
+      "offset": 7988,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ViewController\/Qurbani\/QurbaniCategoryDetails\/Cell\/RichContentDetailsCell.swift",
+      "kind": "FloatLiteral",
+      "offset": 21185,
+      "length": 3,
+      "value": "0.4"
+    },
+    {
+      "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ViewController\/Qurbani\/QurbaniCategoryDetails\/Cell\/RichContentDetailsCell.swift",
+      "kind": "IntegerLiteral",
+      "offset": 21208,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ViewController\/Qurbani\/QurbaniCategoryDetails\/Cell\/RichContentDetailsCell.swift",
+      "kind": "BooleanLiteral",
+      "offset": 21264,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ViewController\/Qurbani\/QurbaniCategoryDetails\/Cell\/RichContentDetailsCell.swift",
+      "kind": "IntegerLiteral",
+      "offset": 21457,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ViewController\/Qurbani\/QurbaniCategoryDetails\/Cell\/RichContentDetailsCell.swift",
+      "kind": "BooleanLiteral",
+      "offset": 21492,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ViewController\/Qurbani\/QurbaniCategoryDetails\/Cell\/RichContentDetailsCell.swift",
+      "kind": "FloatLiteral",
+      "offset": 21545,
+      "length": 3,
+      "value": "0.9"
+    },
+    {
+      "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ViewController\/Qurbani\/QurbaniCategoryDetails\/Cell\/RichContentDetailsCell.swift",
+      "kind": "FloatLiteral",
+      "offset": 21553,
+      "length": 3,
+      "value": "0.9"
+    },
+    {
+      "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ViewController\/Qurbani\/QurbaniCategoryDetails\/Cell\/RichContentDetailsCell.swift",
+      "kind": "IntegerLiteral",
+      "offset": 21576,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ViewController\/Qurbani\/QurbaniCategoryDetails\/Cell\/RichContentDetailsCell.swift",
+      "kind": "BooleanLiteral",
+      "offset": 21632,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ViewController\/Qurbani\/QurbaniCategoryDetails\/Cell\/RichContentDetailsCell.swift",
+      "kind": "IntegerLiteral",
+      "offset": 21771,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ViewController\/Qurbani\/QurbaniCategoryDetails\/Cell\/RichContentDetailsCell.swift",
+      "kind": "IntegerLiteral",
+      "offset": 21912,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ViewController\/Qurbani\/QurbaniCategoryDetails\/Cell\/RichContentDetailsCell.swift",
+      "kind": "BooleanLiteral",
+      "offset": 21968,
       "length": 5,
       "value": "false"
     },
@@ -111712,7 +111852,7 @@
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ViewController\/Home\/ImageZoomViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 13583,
+      "offset": 14580,
       "length": 5,
       "value": "false"
     },
@@ -127784,28 +127924,28 @@
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ViewController\/Allah99Names\/Details\/Fojilot\/Cell\/SwipeCell.swift",
       "kind": "Array",
-      "offset": 547,
+      "offset": 551,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ViewController\/Allah99Names\/Details\/Fojilot\/Cell\/SwipeCell.swift",
       "kind": "BooleanLiteral",
-      "offset": 574,
+      "offset": 578,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ViewController\/Allah99Names\/Details\/Fojilot\/Cell\/SwipeCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 613,
+      "offset": 614,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ViewController\/Allah99Names\/Details\/Fojilot\/Cell\/SwipeCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 1671,
+      "offset": 1660,
       "length": 1,
       "value": "2"
     },
@@ -128349,25 +128489,32 @@
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/Core\/DeenIslamBLSDK.swift",
+      "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/Core\/DeenIslamGPSDK.swift",
       "kind": "BooleanLiteral",
       "offset": 329,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/Core\/DeenIslamBLSDK.swift",
+      "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/Core\/DeenIslamGPSDK.swift",
       "kind": "StringLiteral",
       "offset": 621,
       "length": 32,
       "value": "\"DeenIslamGPSDK token: \""
     },
     {
-      "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/Core\/DeenIslamBLSDK.swift",
+      "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/Core\/DeenIslamGPSDK.swift",
       "kind": "StringLiteral",
       "offset": 652,
       "length": 2,
       "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/Core\/DeenIslamGPSDK.swift",
+      "kind": "StringLiteral",
+      "offset": 4161,
+      "length": 17,
+      "value": "\"ibadah_category\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiService\/PodcastVdoService.swift",
@@ -134252,168 +134399,168 @@
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiResponse\/GPHomeResponse.swift",
       "kind": "StringLiteral",
-      "offset": 1845,
+      "offset": 2429,
       "length": 6,
       "value": "\"text\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiResponse\/GPHomeResponse.swift",
       "kind": "StringLiteral",
-      "offset": 1876,
+      "offset": 2460,
       "length": 10,
       "value": "\"imageurl\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiResponse\/GPHomeResponse.swift",
       "kind": "StringLiteral",
-      "offset": 1913,
+      "offset": 2497,
       "length": 12,
       "value": "\"CategoryId\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiResponse\/GPHomeResponse.swift",
       "kind": "StringLiteral",
-      "offset": 1953,
+      "offset": 2537,
       "length": 13,
       "value": "\"ContentType\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiResponse\/GPHomeResponse.swift",
       "kind": "StringLiteral",
-      "offset": 2963,
+      "offset": 3547,
       "length": 6,
       "value": "\"Date\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiResponse\/GPHomeResponse.swift",
       "kind": "StringLiteral",
-      "offset": 2997,
+      "offset": 3581,
       "length": 13,
       "value": "\"IslamicDate\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiResponse\/GPHomeResponse.swift",
       "kind": "StringLiteral",
-      "offset": 3037,
+      "offset": 3621,
       "length": 12,
       "value": "\"BanglaDate\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiResponse\/GPHomeResponse.swift",
       "kind": "StringLiteral",
-      "offset": 3069,
+      "offset": 3653,
       "length": 5,
       "value": "\"Day\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiResponse\/GPHomeResponse.swift",
       "kind": "StringLiteral",
-      "offset": 3096,
+      "offset": 3680,
       "length": 7,
       "value": "\"Sehri\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiResponse\/GPHomeResponse.swift",
       "kind": "StringLiteral",
-      "offset": 3124,
+      "offset": 3708,
       "length": 6,
       "value": "\"Fajr\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiResponse\/GPHomeResponse.swift",
       "kind": "StringLiteral",
-      "offset": 3154,
+      "offset": 3738,
       "length": 9,
       "value": "\"Sunrise\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiResponse\/GPHomeResponse.swift",
       "kind": "StringLiteral",
-      "offset": 3184,
+      "offset": 3768,
       "length": 6,
       "value": "\"Noon\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiResponse\/GPHomeResponse.swift",
       "kind": "StringLiteral",
-      "offset": 3211,
+      "offset": 3795,
       "length": 6,
       "value": "\"Juhr\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiResponse\/GPHomeResponse.swift",
       "kind": "StringLiteral",
-      "offset": 3237,
+      "offset": 3821,
       "length": 5,
       "value": "\"Asr\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiResponse\/GPHomeResponse.swift",
       "kind": "StringLiteral",
-      "offset": 3265,
+      "offset": 3849,
       "length": 8,
       "value": "\"Sunset\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiResponse\/GPHomeResponse.swift",
       "kind": "StringLiteral",
-      "offset": 3296,
+      "offset": 3880,
       "length": 8,
       "value": "\"Magrib\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiResponse\/GPHomeResponse.swift",
       "kind": "StringLiteral",
-      "offset": 3325,
+      "offset": 3909,
       "length": 6,
       "value": "\"Isha\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiResponse\/GPHomeResponse.swift",
       "kind": "StringLiteral",
-      "offset": 3356,
+      "offset": 3940,
       "length": 10,
       "value": "\"Tahajjut\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiResponse\/GPHomeResponse.swift",
       "kind": "StringLiteral",
-      "offset": 3389,
+      "offset": 3973,
       "length": 8,
       "value": "\"Ishrak\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiResponse\/GPHomeResponse.swift",
       "kind": "StringLiteral",
-      "offset": 3418,
+      "offset": 4002,
       "length": 6,
       "value": "\"wish\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiResponse\/GPHomeResponse.swift",
       "kind": "StringLiteral",
-      "offset": 3447,
+      "offset": 4031,
       "length": 8,
       "value": "\"moment\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiResponse\/GPHomeResponse.swift",
       "kind": "StringLiteral",
-      "offset": 3483,
+      "offset": 4067,
       "length": 13,
       "value": "\"WaktTracker\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiResponse\/GPHomeResponse.swift",
       "kind": "StringLiteral",
-      "offset": 3649,
+      "offset": 4233,
       "length": 6,
       "value": "\"Wakt\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiResponse\/GPHomeResponse.swift",
       "kind": "StringLiteral",
-      "offset": 3678,
+      "offset": 4262,
       "length": 8,
       "value": "\"status\""
     },
@@ -137528,175 +137675,175 @@
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiService\/ApiService.swift",
       "kind": "StringLiteral",
-      "offset": 491,
+      "offset": 486,
       "length": 36,
       "value": "\"https:\/\/api.deenislamic.com\/gp\/api\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiService\/ApiService.swift",
       "kind": "StringLiteral",
-      "offset": 570,
+      "offset": 565,
       "length": 41,
       "value": "\"https:\/\/services.deenislamic.com\/gp\/api\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiService\/ApiService.swift",
       "kind": "StringLiteral",
-      "offset": 654,
+      "offset": 649,
       "length": 53,
       "value": "\"https:\/\/islamic-content.sgp1.digitaloceanspaces.com\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiService\/ApiService.swift",
       "kind": "StringLiteral",
-      "offset": 749,
+      "offset": 744,
       "length": 36,
       "value": "\"https:\/\/mygp-home.deenislamic.com\/\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiService\/ApiService.swift",
       "kind": "StringLiteral",
-      "offset": 827,
+      "offset": 822,
       "length": 35,
       "value": "\"https:\/\/aiapi.deenislamic.com\/api\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiService\/ApiService.swift",
       "kind": "StringLiteral",
-      "offset": 930,
+      "offset": 925,
       "length": 39,
       "value": "\"https:\/\/devapi.deenislamic.com\/gp\/api\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiService\/ApiService.swift",
       "kind": "StringLiteral",
-      "offset": 1015,
+      "offset": 1010,
       "length": 41,
       "value": "\"https:\/\/services.deenislamic.com\/gp\/api\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiService\/ApiService.swift",
       "kind": "StringLiteral",
-      "offset": 1770,
+      "offset": 1765,
       "length": 8,
       "value": "\"Device\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiService\/ApiService.swift",
       "kind": "StringLiteral",
-      "offset": 1787,
+      "offset": 1782,
       "length": 5,
       "value": "\"sdk\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiService\/ApiService.swift",
       "kind": "StringLiteral",
-      "offset": 1819,
+      "offset": 1814,
       "length": 8,
       "value": "\"client\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiService\/ApiService.swift",
       "kind": "StringLiteral",
-      "offset": 1836,
+      "offset": 1831,
       "length": 5,
       "value": "\"2.2\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiService\/ApiService.swift",
       "kind": "StringLiteral",
-      "offset": 1868,
+      "offset": 1863,
       "length": 12,
       "value": "\"appVersion\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiService\/ApiService.swift",
       "kind": "StringLiteral",
-      "offset": 1938,
+      "offset": 1933,
       "length": 13,
       "value": "\"deviceModel\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiService\/ApiService.swift",
       "kind": "StringLiteral",
-      "offset": 2018,
+      "offset": 2013,
       "length": 10,
       "value": "\"deviceID\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiService\/ApiService.swift",
       "kind": "StringLiteral",
-      "offset": 2089,
+      "offset": 2084,
       "length": 13,
       "value": "\"iosDeviceID\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiService\/ApiService.swift",
       "kind": "StringLiteral",
-      "offset": 2162,
+      "offset": 2157,
       "length": 9,
       "value": "\"myblsdk\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiService\/ApiService.swift",
       "kind": "StringLiteral",
-      "offset": 2203,
+      "offset": 2198,
       "length": 12,
       "value": "\"h8JD1vNStY\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiService\/ApiService.swift",
       "kind": "StringLiteral",
-      "offset": 2336,
+      "offset": 2331,
       "length": 8,
       "value": "\"Device\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiService\/ApiService.swift",
       "kind": "StringLiteral",
-      "offset": 2353,
+      "offset": 2348,
       "length": 5,
       "value": "\"sdk\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiService\/ApiService.swift",
       "kind": "StringLiteral",
-      "offset": 2385,
+      "offset": 2380,
       "length": 8,
       "value": "\"client\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiService\/ApiService.swift",
       "kind": "StringLiteral",
-      "offset": 2402,
+      "offset": 2397,
       "length": 5,
       "value": "\"1.2\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiService\/ApiService.swift",
       "kind": "StringLiteral",
-      "offset": 2434,
+      "offset": 2429,
       "length": 12,
       "value": "\"appVersion\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiService\/ApiService.swift",
       "kind": "StringLiteral",
-      "offset": 2504,
+      "offset": 2499,
       "length": 13,
       "value": "\"deviceModel\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiService\/ApiService.swift",
       "kind": "StringLiteral",
-      "offset": 2584,
+      "offset": 2579,
       "length": 10,
       "value": "\"deviceID\""
     },
     {
       "filePath": "\/Users\/deep\/Downloads\/iOS_SDK\/SDK_MYGP_IBADAH\/DeenGPSDK-Deep\/DeenIslamSDK\/ApiService\/ApiService.swift",
       "kind": "StringLiteral",
-      "offset": 2655,
+      "offset": 2650,
       "length": 13,
       "value": "\"iosDeviceID\""
     },

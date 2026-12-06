@@ -794,7 +794,7 @@
 		</data>
 		<key>Modules/DeenIslamSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		vyUq4Iha/ce0W1xk7teFrfhcdUQ=
+		yOCiYIwSnTstdT/S+FZG+xrV5Zg=
 		</data>
 		<key>Modules/DeenIslamSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -810,11 +810,11 @@
 		</data>
 		<key>Modules/DeenIslamSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		RZVLIAjL6jPonVlM5L8rMegqjj8=
+		mlas5/CzoD/V3ejvYJLwRSGPg70=
 		</data>
 		<key>Modules/DeenIslamSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		vyUq4Iha/ce0W1xk7teFrfhcdUQ=
+		yOCiYIwSnTstdT/S+FZG+xrV5Zg=
 		</data>
 		<key>Modules/DeenIslamSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -830,7 +830,7 @@
 		</data>
 		<key>Modules/DeenIslamSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		u369+r19tSlIllgkiP0NCHTflvA=
+		2Mpa45uaLR5JE6JpmdmFq0N7drE=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -2873,7 +2873,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			cFdkURUGbtR1qOE1RAQGaSoWpvAxvIvlcHlUoxs21yg=
+			fH0FZioY2ukQgOrduzDX/YMy9uc0EDbn+Oxdq7Dip10=
 			</data>
 		</dict>
 		<key>Modules/DeenIslamSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -2901,14 +2901,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			MvEcXcWEcRds9eqShZup1I1XWW37ut8e+St3f1RNVW4=
+			upeXV2nzgIFOWJOgkmlVT/3h8fDrPAN6jMott8aXB4A=
 			</data>
 		</dict>
 		<key>Modules/DeenIslamSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			cFdkURUGbtR1qOE1RAQGaSoWpvAxvIvlcHlUoxs21yg=
+			fH0FZioY2ukQgOrduzDX/YMy9uc0EDbn+Oxdq7Dip10=
 			</data>
 		</dict>
 		<key>Modules/DeenIslamSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -2936,7 +2936,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			UpjruwawbvNeFO5lc3iytz+u4OovrG7EA5JxjpihNtw=
+			XkQss22yfVeDAOAKUu/JXCuGJW/4tbagWsmO0Oqa4mY=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
