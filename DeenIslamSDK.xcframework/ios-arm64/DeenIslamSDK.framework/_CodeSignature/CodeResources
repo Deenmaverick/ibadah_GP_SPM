@@ -794,7 +794,7 @@
 		</data>
 		<key>Modules/DeenIslamSDK.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		aC7Aj9oWHRh5VT9fJ7GUvp/+Sf0=
+		5SXUvwytwr0q415TRqrGu9x4NwM=
 		</data>
 		<key>Modules/DeenIslamSDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -810,7 +810,7 @@
 		</data>
 		<key>Modules/DeenIslamSDK.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		Cpw98qScAu3OOJiSLkkt3OMFM44=
+		+h6lx+L6w6s2+b0KPa5mGrrltN4=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -2853,7 +2853,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			O5wktb1KdCwoozr+uG5MwnAhjP2+m4kJgatghtk9cCc=
+			XrKwlqBv2q4SzRHVwSC82txZRLFATsA1JsHxG3xcZvs=
 			</data>
 		</dict>
 		<key>Modules/DeenIslamSDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -2881,7 +2881,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			h7e0l/46x9zxhSL5Cn6wMX7KVJeZa/WksTXZyynHr5M=
+			OWQrHA2ez4nAog74jtr9LUCmVUbBCeMBdNYVeaqhCx8=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

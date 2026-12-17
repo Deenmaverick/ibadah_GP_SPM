@@ -38,7 +38,7 @@
 		</data>
 		<key>Assets.car</key>
 		<data>
-		Y63S3mZAad4LEqOBzTdHvonIq/Y=
+		JZTU11zLVxq1gBp4sn7E4Zcg82s=
 		</data>
 		<key>AutoRenewOffCell.nib</key>
 		<data>
@@ -794,7 +794,7 @@
 		</data>
 		<key>Modules/DeenIslamSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		yOCiYIwSnTstdT/S+FZG+xrV5Zg=
+		YOoxXGl3ZhzGQy/76XKhrF815aM=
 		</data>
 		<key>Modules/DeenIslamSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -810,11 +810,11 @@
 		</data>
 		<key>Modules/DeenIslamSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		mlas5/CzoD/V3ejvYJLwRSGPg70=
+		x1TPqPLpkg5ILo9A03p3FO8CSuM=
 		</data>
 		<key>Modules/DeenIslamSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		yOCiYIwSnTstdT/S+FZG+xrV5Zg=
+		YOoxXGl3ZhzGQy/76XKhrF815aM=
 		</data>
 		<key>Modules/DeenIslamSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -830,7 +830,7 @@
 		</data>
 		<key>Modules/DeenIslamSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		2Mpa45uaLR5JE6JpmdmFq0N7drE=
+		rGe3O0+mUqmdFMNlAu3bJ4epPdY=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -1557,7 +1557,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			qBvF7tgCjEn6TJZJzWadfVyQeGwkbsFBS6g+1VgpkPE=
+			a2ZJ1SxFT2Y5jazIEUPyE8Bh/R20p8s49+2dsuMjcUc=
 			</data>
 		</dict>
 		<key>AutoRenewOffCell.nib</key>
@@ -2873,7 +2873,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			fH0FZioY2ukQgOrduzDX/YMy9uc0EDbn+Oxdq7Dip10=
+			LoxB4kiHcx2OXrZpdj4KHpVCXy1TXNIup8ZzX/hvg6w=
 			</data>
 		</dict>
 		<key>Modules/DeenIslamSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -2901,14 +2901,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			upeXV2nzgIFOWJOgkmlVT/3h8fDrPAN6jMott8aXB4A=
+			34hEX7ccvgcCUrA8nWme18+fSj9dvKUuT7ruquqpvW8=
 			</data>
 		</dict>
 		<key>Modules/DeenIslamSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			fH0FZioY2ukQgOrduzDX/YMy9uc0EDbn+Oxdq7Dip10=
+			LoxB4kiHcx2OXrZpdj4KHpVCXy1TXNIup8ZzX/hvg6w=
 			</data>
 		</dict>
 		<key>Modules/DeenIslamSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -2936,7 +2936,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			XkQss22yfVeDAOAKUu/JXCuGJW/4tbagWsmO0Oqa4mY=
+			aXSLiaH1+9iqR7KLJ5+B1tpYZ3YSStgcGM6FKps0fl8=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
